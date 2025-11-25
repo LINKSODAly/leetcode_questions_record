@@ -1,0 +1,2 @@
+# leetcode_questions_record
+大家好，我是一个编程新手，头一次了解github社区，我将在此记录我的力扣刷题记录
